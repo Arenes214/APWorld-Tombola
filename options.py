@@ -33,7 +33,7 @@ class CardGenerationCriteria(Choice):
       (All columns will have at least one number)
       (Numbers in the same column are ordered in ascending order)
 
-    - Order: Numbers will be distributed into card in order.
+    - Order: Numbers will be distributed into cards in order.
       (1 in Card 1, 2 in Card 2, ..., 6 in Card 6, 7 in Card 1, 8 in Card 2, ...)
 
     - Chaos: Numbers will not respect the Tombola rules respected by the Classic option.
